@@ -7,7 +7,7 @@ nav: true
 nav_order: 3
 ---
 
-My teaching emphasizes **physical understanding**, **mathematical clarity**, and **connections between theory and real-world systems**. Our primary aim is to train students to think critically, to derive, estimate, and assess rather than merely apply formulas.
+My teaching emphasizes **physical understanding**, **mathematical clarity**, and **connections between theory and real-world systems**. Our primary aim is to train students to think critically, to derive, estimate, and assess
 
 ---
 
