@@ -14,22 +14,22 @@ My teaching emphasizes **physical understanding**, **mathematical clarity**, and
 ### Undergraduate Courses / Tutorials
 
 #### **Transport Phenomena**  
-*B.Tech Chemical Engineering (Third Year)* (Dec 2025- Apr 2026)
+*B.Tech Chemical Engineering (Third Year)* (Dec'25-Apr'26)
 
 #### **Comprehensive Course Viva**  
-*B.Tech Chemical Engineering (Third Year)* (Dec 2025- Apr 2026)
+*B.Tech Chemical Engineering (Third Year)* (Dec'25-Apr'26)
 
 #### **Engineering Biology** 
 *B.Tech (First year)* (Aug'25-Nov'25, Jan'26-May'26)
 
 #### **Chemical Reaction Engineering**
-*B.Tech Chemical Engineering* (Jul 2026-Nov 2027)
+*B.Tech Chemical Engineering* (Jul'26-Nov'27)
 
 #### **Process Modeling and Simulation**
-*B.Tech Chemical Engineering* (Jul 2026-Nov 2027)
+*B.Tech Chemical Engineering* (Jul'26-Nov'27)
 
 #### **Corrosion Engineering** 
-*B.Tech Chemical Engineering (Fourth year)* (Jul 2025-Nov 2025)
+*B.Tech Chemical Engineering (Fourth year)* (Jul'25-Nov'25)
 
 ### Selected Transport Phenomena notes
 
@@ -40,10 +40,10 @@ My teaching emphasizes **physical understanding**, **mathematical clarity**, and
 
 ## Laboratory Instruction
 
-- **Heat Transfer Laboratory** (Jul 2025-Nov 2025) 
-- **Fluid and Particle Mechanics Laboratory**  (Jan 2026-)
-- **Python Programming Laboratory** (Jul 2025-Nov 2025)
-- **MATLAB Programming Laboratory** (Jan 2026-)
+- **Heat Transfer Laboratory** (Jul'25-Nov'25, Jul'26-Nov'26) 
+- **Fluid and Particle Mechanics Laboratory** (Jan'26-May'26)
+- **Python Programming Laboratory** (Jul'25-Nov'25)
+- **MATLAB Programming Laboratory** (Jan'26-May'26)
 
 ---
 
