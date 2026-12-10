@@ -16,17 +16,17 @@ My teaching emphasizes **physical understanding**, **mathematical clarity**, and
 #### **Transport Phenomena**  
 *B.Tech Chemical Engineering (Third Year)* (Dec'25-Apr'26)
 
-#### **Comprehensive Course Viva**  
-*B.Tech Chemical Engineering (Third Year)* (Dec'25-Apr'26)
-
-#### **Engineering Biology** 
-*B.Tech (First year)* (Aug'25-Nov'25, Jan'26-May'26)
-
 #### **Chemical Reaction Engineering**
 *B.Tech Chemical Engineering* (Jul'26-Nov'27)
 
 #### **Process Modeling and Simulation**
 *B.Tech Chemical Engineering* (Jul'26-Nov'27)
+
+#### **Comprehensive Course Viva**  
+*B.Tech Chemical Engineering (Third Year)* (Dec'25-Apr'26)
+
+#### **Engineering Biology** 
+*B.Tech (First year)* (Aug'25-Nov'25, Jan'26-May'26)
 
 #### **Corrosion Engineering** 
 *B.Tech Chemical Engineering (Fourth year)* (Jul'25-Nov'25)
