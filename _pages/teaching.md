@@ -54,13 +54,11 @@ My teaching emphasizes **physical understanding**, **mathematical clarity**, and
 
 ## Course Materials
 
-Selected materials such as:
-- Lecture notes
-- Problem sets
-- Tutorials
+### Selected Transport Phenomena notes
 
-are shared with enrolled students / posted on the website .  
-Lecture material may be added here in the future.
+- [Rigid sphere model for viscosity (PDF)](/files/teaching/rigid-sphere-model-viscosity.pdf)
+
+Additional lecture notes, problem sets, and tutorials may be added here for enrolled students.
 
 ---
 
