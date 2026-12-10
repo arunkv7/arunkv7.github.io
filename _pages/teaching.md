@@ -34,6 +34,12 @@ My teaching emphasizes **physical understanding**, **mathematical clarity**, and
 #### **Engineering Biology** 
 *B.Tech (First year)* (Jul 2025-Nov 2025)
 
+### Selected Transport Phenomena notes
+
+- [Rigid sphere model for viscosity (PDF)](/files/teaching/rigid-sphere-model-viscosity.pdf)
+
+Additional lecture notes, problem sets, and tutorials may be added here for enrolled students.
+
 ---
 
 ## Laboratory Instruction
@@ -54,11 +60,6 @@ My teaching emphasizes **physical understanding**, **mathematical clarity**, and
 
 ## Course Materials
 
-### Selected Transport Phenomena notes
-
-- [Rigid sphere model for viscosity (PDF)](/files/teaching/rigid-sphere-model-viscosity.pdf)
-
-Additional lecture notes, problem sets, and tutorials may be added here for enrolled students.
 
 ---
 
