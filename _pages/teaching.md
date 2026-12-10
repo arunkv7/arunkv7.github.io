@@ -14,13 +14,13 @@ My teaching emphasizes **physical understanding**, **mathematical clarity**, and
 ### Undergraduate Courses / Tutorials
 
 #### **Transport Phenomena**  
-*B.Tech Chemical Engineering (Third Year)* (Dec 2025-)
+*B.Tech Chemical Engineering (Third Year)* (Dec 2025- Apr 2026)
 
 #### **Comprehensive Course Viva**  
-*B.Tech Chemical Engineering (Fourth Year)* (Dec 2025-)
+*B.Tech Chemical Engineering (Third Year)* (Dec 2025- Apr 2026)
 
 #### **Engineering Biology** 
-*B.Tech (First year)* (Jan 2026-)
+*B.Tech (First year)* (Aug'25-Nov'25, Jan'26-May'26)
 
 #### **Chemical Reaction Engineering**
 *B.Tech Chemical Engineering* (Jul 2026-Nov 2027)
@@ -31,14 +31,10 @@ My teaching emphasizes **physical understanding**, **mathematical clarity**, and
 #### **Corrosion Engineering** 
 *B.Tech Chemical Engineering (Fourth year)* (Jul 2025-Nov 2025)
 
-#### **Engineering Biology** 
-*B.Tech (First year)* (Jul 2025-Nov 2025)
-
 ### Selected Transport Phenomena notes
 
 - [Rigid sphere model for viscosity (PDF)](/files/teaching/rigid-sphere-model-viscosity.pdf)
-
-Additional lecture notes, problem sets, and tutorials may be added here for enrolled students.
+- [Rigid sphere model for thermal conductivity (PDF)](/files/teaching/rigid-sphere-model-thermal-conductivity.pdf)
 
 ---
 
@@ -56,9 +52,6 @@ Additional lecture notes, problem sets, and tutorials may be added here for enro
 #### **Fluid Mechanics**  
 
 #### **Applied Mathematical Methods**  
-
-
-## Course Materials
 
 
 ---
